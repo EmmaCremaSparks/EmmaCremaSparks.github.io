@@ -1,0 +1,13 @@
+MAREA CARTAS (aplicación instalable, pantalla completa, funciona sin internet)
+
+SUBIR A GITHUB PAGES
+1) En tu repositorio: Add file > Upload files.
+2) Arrastrá TODOS los archivos de esta carpeta (index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png), sueltos en la raíz, no la carpeta.
+3) Commit changes. En 1 o 2 minutos queda en https://TU-USUARIO.github.io/NOMBRE-DEL-REPO/
+   Si ya tenías otra app en ese repo, usá un repositorio nuevo para no pisarla.
+
+INSTALAR EN LA TABLET
+- Android (Chrome): menú ⋮ > "Instalar aplicación" / "Agregar a la pantalla de inicio".
+- iPad (Safari): Compartir > "Agregar a pantalla de inicio".
+- Windows (Edge/Chrome): ícono de instalar en la barra de direcciones.
+Abrila una vez con internet; después funciona sin conexión.
